@@ -1,0 +1,22 @@
+.grid-row {
+  display: flex;
+  gap: 0;
+}
+
+.cell-wrap {
+  width: 50px;
+  height: 50px;
+  background-color: darkgray;
+}
+.cell-wrap:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+.active{
+    background-color: lightblue;
+}
+
+.me{
+    background-color: lightcoral;
+}
